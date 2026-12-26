@@ -28,6 +28,7 @@
 @import url('/css/components/posts.css');
 @import url('/css/components/footer.css');
 @import url('/css/components/shortcodes.css');
+@import url('/css/components/tooltip.css');
 
 /* [ Font Family: Golos Text ] */
 @font-face {

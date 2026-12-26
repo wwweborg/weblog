@@ -1,0 +1,9 @@
+.tooltip {
+  --tt-bg: #252525;
+  --tt-color: #ffffff;
+  --tt-size: .9rem;
+  --tt-padding: 7px 11px;
+  --tt-radius: 5rem;
+  --tt-gap: 2rem;
+  --tt-duration: 0.2s;
+}

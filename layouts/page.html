@@ -1,13 +1,22 @@
 {{ define "main" }}
   <article class="entry{{ if eq .Section "posts" }} entry--post{{ end }}">
   <header class="entry__header">
+    {{ if eq .Section "posts" }}
+      <nav class="entry__breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          {{ range .Ancestors.Reverse }}
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+          {{ end }}
+        </ol>
+      </nav>
+    {{ end }}
     <h1>{{ .Title }}</h1>
     {{ if eq .Section "posts" }}
       {{ with .Description }}<p class="entry__description">{{ . }}</p>{{ end }}
       {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
       {{ $dateHuman := .Date | time.Format ":date_long" }}
       <div class="entry__meta">
-        <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
+        <time datetime="{{ $dateMachine }}"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i i-calendar"><rect width="18" height="17" x="3" y="5" rx="3"></rect><path d="M21 10H3m14-5V2M7 5V2"></path></svg> {{ $dateHuman }}</time>
         <span aria-hidden="true">·</span>
         <span>{{ .ReadingTime }} min read</span>
       </div>
