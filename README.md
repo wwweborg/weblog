@@ -49,7 +49,7 @@ theme = 'weblog'
 ```toml
 [params]
   handle = '@yourname'
-  avatar = '/images/avatar.webp'   # file at static/images/avatar.webp
+  avatar = 'images/avatar.webp'   # file at static/images/avatar.webp
 
 [menus]
   [[menus.main]]

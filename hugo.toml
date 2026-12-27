@@ -10,7 +10,7 @@ title = 'Weblog'
 
 [params]
   handle = '@yourname'
-  avatar = '/images/avatar.webp'
+  avatar = 'images/avatar.webp'
 
 [menus]
   [[menus.main]]
