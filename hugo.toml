@@ -6,7 +6,7 @@ title = 'Weblog'
   noClasses = false
 
 [pagination]
-  pagerSize = 5
+  pagerSize = 4
 
 [params]
   handle = '@yourname'
