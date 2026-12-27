@@ -3,10 +3,10 @@
 #METADATA
 = NameFile: main
 = Extension: .css
-= Description: Hugo theme simple.
-= Version: #0.1.2026.11.17
-= Author: @jainnuck "github"
-= Org: @wwweborg "github"
+= Description: A minimalist Hugo theme for a developer’s personal journal.
+= Version: #0.2.0
+= Author: @jainnuck (GitHub)
+= Org: @wwweborg (GitHub)
 = Tags: "Blog", "HTML", "Hugo"
 = Keywords: [`HyperText Markup Language`, `Cascading Style Sheets`, `JavaScript`, `Markdown`]
 
@@ -24,11 +24,12 @@
 
 /* [ Imports ] */
 @import url('/css/components/header.css');
+@import url('/css/components/tooltip.css');
 @import url('/css/components/hero.css');
 @import url('/css/components/posts.css');
-@import url('/css/components/footer.css');
 @import url('/css/components/shortcodes.css');
-@import url('/css/components/tooltip.css');
+@import url('/css/components/footer.css');
+@import url('/css/components/variables.css');
 
 /* [ Font Family: Golos Text ] */
 @font-face {
