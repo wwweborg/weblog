@@ -383,6 +383,11 @@ main h1 {
   color: var(--accent);
 }
 
+article h1 {
+  text-align: left;
+  margin-bottom: 0;
+}
+
 .postsP p {
   padding: 0 0 3rem 0;
   text-align: center;
