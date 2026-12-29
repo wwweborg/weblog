@@ -1,15 +1,28 @@
+/* ===
+
+#METADATA
+= NameFile: footer
+= Extension: .css
+= Author: @jainnuck (GitHub)
+
+#TableOfContent
+= 
+
+=== */
+
+
 footer {
-  margin-top: 1rem;
+  margin-top: var(--footer-top-space);
 }
 
 .footer__content {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem 1.5rem;
-  padding-block: 1.25rem 2rem;
-  color: var(--muted);
-  font-size: 0.9rem;
+  gap: var(--space-between-footer-content);
+  padding-block: var(--footer-content-inner-space);
+  color: var(--muted);    /* General Variable */
+  font-size: 1rem;
 }
 
 .footer__brand {
@@ -19,14 +32,10 @@ footer {
 .footer__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--footer-links-gap);
 }
 
 .footer__links a {
-  color: inherit;
-  text-underline-offset: 0.2em;
-}
-
-.footer__links a:hover {
   color: var(--accent);
+  text-underline-offset: 0.2em;
 }

@@ -1,66 +1,87 @@
 /* ===
 
-= Author: @jainnuck "github"
+#METADATA
+= NameFile: header
+= Extension: .css
+= Author: @jainnuck (GitHub)
 
 #TableOfContent
-= 
+= Sticky site navigation
+= Capsule style
+  = General Variable
+= Profile styles of the first capsule
+  = General Variable
+  = General Variable
+= Navigation styles of the second capsule
+  = General Variable
+  = General Variable
+  = General Variable
+= Styles of the dot that separates the internal navigation and social media
+= Styles of the SVGs (icons) of the header navigation
+  = Brand icons don't have "fill", so they get painted with the text color.
 
 === */
+
 
 /* [ Sticky site navigation ] */
 body > header {
     position: sticky;
-    top: 0.75rem;
-    z-index: 10;
+    top: var(--header-top-space);
+    z-index: var(--z-header);
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.75rem;
-    padding: 1rem 0 4rem 0;
+    gap: var(--space-between-capsules);
 }
 
+/* [ Capsule style ] */
 .capsule {
     display: flex;
     align-items: center;
-    gap: 0.25rem;
-    padding: 0.25rem;
-    background: var(--sf);
-    border-radius: 5rem;
+    gap: var(--header-icon-space);
+    padding: var(--capsule-space);
+    background: var(--surface);     /* General Variable */
+    border-radius: var(--capsule-rounding);
+    /* border: var(--border-color); */
+    /* box-shadow: var(--header-shadow); */
 }
 
+/* [ Profile styles of the first capsule ] */
 .profile {
-  gap: .6rem;
-  padding: 0 1rem 0 .4rem;
-  color: var(--text);
-  font-family: var(--fontSans);
-  font-size: 0.9rem;
+  gap: var(--avatar-name-gap);
+  padding: var(--profile-space);
+  color: var(--text);     /* General Variable */
+  font-family: var(--font-text);    /* General Variable */
+  font-size: var(--profile-font-size);
   text-decoration: none;
 }
 
 .profile img {
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 50%;
+  width: var(--profile-image-width);
+  height: var(--profile-image-height);
+  border-radius: var(--profile-image-rounding);
   object-fit: cover;
 }
 
+/* [ Navigation styles of the second capsule ] */
 nav.capsule a {
   display: grid;
   place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 50%;
-  color: var(--muted);
+  width: var(--capsule-navigation-width);
+  height: var(--capsule-navigation-height);
+  border-radius: var(--capsule-navigation-rounding);
+  color: var(--muted);    /* General Variable */
   text-decoration: none;
   transition: color 0.15s, background-color 0.15s;
 }
 
 nav.capsule a:hover,
 nav.capsule a[aria-current="page"] {
-  color: var(--text);
-  background: var(--bg);
+  color: var(--text);     /* General Variable */
+  background: var(--background);    /* General Variable */
 }
 
+/* [ Styles of the dot that separates the internal navigation and social media ] */
 .dot {
   width: 4px;
   height: 4px;
@@ -70,13 +91,14 @@ nav.capsule a[aria-current="page"] {
   opacity: 0.5;
 }
 
+/* [ Styles of the SVGs (icons) of the header navigation ] */
 .icon svg {
   display: block;
-  width: 1.25rem;
-  height: 1.25rem;
+  width: var(--header-icon-width);
+  height: var(--header-icon-height);
 }
 
-/* Los iconos de marcas no traen "fill", así que se pintan del color del texto */
+/* Brand icons don't have "fill", so they get painted with the text color. */
 .icon svg:not([fill]) {
   fill: currentColor;
 }

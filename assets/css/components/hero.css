@@ -1,17 +1,37 @@
+/* ===
+
+#METADATA
+= NameFile: hero
+= Extension: .css
+= Author: @jainnuck (GitHub)
+
+#TableOfContent
+= Blue (accent) color of the hero text
+  = General Variable
+= Hero title styles
+  = General Variable
+= Hero paragraph styles
+  = General Variable
+
+=== */
+
+/* Blue (accent) color of the hero text */
 .highlight {
-  color: var(--accent);
+  color: var(--accent);     /* General Variable */
 }
 
+/* Hero title styles */
 .intro {
-  margin-block: 2rem 0.5rem;
-  font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -1px;
+  margin-block: var(--hero-introduction-margins);
+  font-size: var(--hero-introduction-font-size);
+  font-weight: var(--hero-title-font-weight);
+  line-height: var(--hero-title-line-height);
+  letter-spacing: var(--hero-title-letter-spacing);
   text-align: center;
-  color: var(--text);
+  color: var(--text);     /* General Variable */
 }
 
+/* Hero paragraph styles */
 .intro p {
   margin: 0;
 }
@@ -20,14 +40,14 @@
   max-width: 45ch;
   margin-inline: auto;
   text-align: center;
-  color: var(--muted);
+  color: var(--muted);    /* General Variable */
 }
 
 .introTwo p {
-    font-size: 1.125rem;
-    padding: 0 0 3rem 0;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
+  font-size: var(--hero-paragraph-font-size);
+  padding-bottom: var(--hero-paragraph-bottom-space);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }

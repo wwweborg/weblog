@@ -1,16 +1,205 @@
-/* [ Variables ] */
+/* ===
+
+#METADATA
+= NameFile: variables
+= Extension: .css
+= Author: @jainnuck (GitHub)
+
+#TableOfContent
+
+=== */
 :root {
     color-scheme: light dark;
 
-    /* [ COLORS ] */
-    --bg: #FFF;
-    --sf: #ECECEC;
-    --sfTwo: #f5f5f5;
+    /* {{-- General Variables --}} */
+    --background: #FFF;
+    --surface: #ECECEC;
+    --top-surface: #f5f5f5;
     --text: #191919;
-    --textP: #3a3a3a;
+    --paragraph-color: #3a3a3a;
     --muted: #767676;
     --accent: #006FFF;
     --border: #CCC;
+
+
+    /* ===== [ HEADER ] ===== */
+
+    /* {{-- body > header --}} */
+    --header-top-space: 0.75rem;
+    --z-header: 10;
+    --space-between-capsules: 0.75rem;
+    /* {{-- .capsule --}} */
+    --header-icon-space: 0.25rem;
+    --capsule-space: 0.25rem;
+    --capsule-rounding: 5rem;
+    --border-color: solid 1px var(--top-surface);
+    --header-shadow: 0 0 1rem #99999977;
+    /* {{-- .profile --}} */
+    --avatar-name-gap: .6rem;
+    --profile-space: 0 1rem 0 .4rem;
+    --profile-font-size: 1rem;
+    /* {{-- .profile img --}} */
+    --profile-image-width: 2.25rem;
+    --profile-image-height: var(--profile-image-width);
+    --profile-image-rounding: 50%;
+    --capsule-navigation-width: 2.25rem;
+    --capsule-navigation-height: var(--capsule-navigation-width);
+    --capsule-navigation-rounding: 50%;
+    /* {{-- .icon svg --}} */
+    --header-icon-width: 1.25rem;
+    --header-icon-height: var(--header-icon-height);
+    
+    /* {{-- Tooltip Color --}} */
+    --tooltip-background: #252525;
+    --tooltip-color: #FFF;
+
+
+    /* ===== [ HERO ] ===== */
+
+    /* {{-- .intro --}} */
+    --hero-introduction-margins: 6rem 0;
+    --hero-introduction-font-size: clamp(2rem, 4vw, 3rem);
+    --hero-title-font-weight: 600;
+    --hero-title-line-height: 1;
+    --hero-title-letter-spacing: -1px;
+    /* {{-- .introTwo p --}} */
+    --hero-paragraph-font-size: 1.125rem;
+    --hero-paragraph-bottom-space: 3rem;
+
+
+    /* ===== [ POSTS ] ===== */
+
+    /* {{-- main h1 --}} */
+    --posts-main-page-title-font-size: 2.5rem;
+    --posts-main-page-title-top-space: 6rem;
+    --posts-main-page-title-margin: 0;
+    /* {{-- .post-list --}} */
+    --posts-gap: 1rem;
+    --space-between-posts: 1rem 3rem;
+    /* {{-- .post-card --}} */
+    --post-cards-bottom-space: 2rem;
+    --bottom-border-style:  dashed 1px var(--border);
+    /* {{-- .post-card h2 --}} */
+    --card-title-margin: 0;
+    --card-title-font-size: 1.5rem;
+    --card-title-height: 1.3;
+    /* {{-- .post-card time --}} */
+    --card-time-font-size: 1rem;
+    /* {{-- .post-card__description --}} */
+    --card-description-top-margin: .65rem;
+    --card-description-font-size: 1rem;
+    /* {{-- .read-more --}} */
+    --card-link-top-margin: 1rem;
+    /* {{-- .pagination --}} */
+    --pagination-gap: 1rem;
+    --pagination-margin-block: 2rem 4rem;
+    --pagination-padding-top: 1rem;
+    --pagination-font-size: 1rem;
+    --pagination-link-underline-offset: 0.2em;
+    --pagination-status-order: -1;
+    --pagination-status-width: 100%;
+    /* == [ ENTRY POST ] == */
+    /* {{-- .entry--post --}} */
+    --entry-post-max-width: 70ch;
+    --entry-post-margin: 3.5rem auto 5rem;
+    --entry-post-mobile-margin: 2rem 3.5rem;
+    /* {{-- .entry__description --}} */
+    --entry-description-max-width: 58ch;
+    --entry-description-margin: 0.9rem 0 1rem;
+    --entry-description-font-size: 1.08rem;
+    --entry-description-line-height: 1.6;
+    /* {{-- .entry__header --}} */
+    --entry-header-inline-start: 0.1rem;
+    --entry-header-bottom-margin: 2rem;
+    --entry-header-bottom-padding: 1.5rem;
+    --entry-header-border-width: 1px;
+    --entry-header-mobile-bottom-margin: 1.5rem;
+    /* {{-- .entry__breadcrumbs --}} */
+    --entry-breadcrumbs-bottom-margin: 0.6rem;
+    --entry-breadcrumbs-font-size: 1rem;
+    --entry-breadcrumbs-gap: 0.4rem;
+    --entry-breadcrumbs-margin: 0;
+    --entry-breadcrumbs-padding: 0;
+    --entry-breadcrumb-separator-space: 0.4rem;
+    /* {{-- .entry__header h1 --}} */
+    --entry-title-font-size: clamp(2.25rem, 7vw, 2.5rem);
+    --entry-title-font-weight: 500;
+    --entry-title-line-height: 1.05;
+    --entry-title-letter-spacing: -1px;
+    --entry-title-margin: 0;
+    --entry-title-mobile-font-size: clamp(2.15rem, 12vw, 2rem);
+    /* {{-- .entry__meta --}} */
+    --entry-meta-gap: 0.55rem;
+    --entry-meta-font-size: 1rem;
+    --entry-meta-time-gap: 0.4em;
+    --entry-meta-time-font-size: 1rem;
+    --entry-meta-icon-width: 1.2rem;
+    --entry-meta-icon-height: 1.2rem;
+    /* {{-- .entry__content --}} */
+    --entry-content-font-size: clamp(1.05rem, 1.5vw, 1.125rem);
+    --entry-content-line-height: 1.5;
+    --entry-content-mobile-line-height: 1.75;
+    --entry-content-child-margin-block: 0 1.4em;
+    --entry-content-heading-top-margin: 2.25em;
+    --entry-content-heading-bottom-margin: 0.65em;
+    --entry-content-heading-line-height: 1.2;
+    --entry-content-heading-letter-spacing: -0.025em;
+    --entry-content-h2-bottom-padding: 0.35em;
+    --entry-content-h2-border-width: 1px;
+    --entry-content-h2-font-size: 1.65em;
+    --entry-content-h3-font-size: 1.35em;
+    --entry-content-h4-font-size: 1.12em;
+    --entry-content-link-decoration-thickness: 1px;
+    --entry-content-link-underline-offset: 0.2em;
+    --entry-content-image-width: 120%;
+    --entry-content-image-margin: 2.25rem 0;
+    --entry-content-image-left: 50%;
+    --entry-content-image-transform: translateX(-50%);
+    --entry-content-image-border-radius: 0.4rem;
+    --entry-content-figure-margin: 2.25rem 0;
+    --entry-content-figcaption-top-margin: 0.6rem;
+    --entry-content-figcaption-font-size: 0.85em;
+    --entry-content-pre-padding: 1rem 1.25rem;
+    --entry-content-pre-border-radius: 0.75rem;
+    --entry-content-pre-font-size: 1rem;
+    --entry-content-pre-line-height: 1.65;
+    --entry-content-pre-tab-size: 2;
+    --entry-content-inline-code-padding: 0.15em 0.4em;
+    --entry-content-inline-code-border-radius: 0.35rem;
+    --entry-content-inline-code-font-size: 0.9em;
+    --entry-content-blockquote-margin: 2rem 0;
+    --entry-content-blockquote-padding: 0.25rem 0 0.25rem 1.25rem;
+    --entry-content-blockquote-border-width: 3px;
+    --entry-content-blockquote-font-size: 1.08em;
+    --entry-content-blockquote-paragraph-margin: 0;
+    --entry-content-list-padding: 1.35em;
+    --entry-content-list-item-top-margin: 0.35em;
+    --entry-content-hr-margin: 3rem auto;
+    --entry-content-hr-width: 4rem;
+    --entry-content-hr-border: 0;
+    --entry-content-hr-border-top-width: 2px;
+    /* {{-- article tags --}} */
+    --entry-tags-top-margin: 3rem;
+    --entry-tags-bottom-padding: 2rem;
+    --entry-tags-border-width: 1px;
+    --entry-tags-gap: 0.5rem;
+    --entry-tags-list-margin: 0.5rem 0 0;
+    --entry-tags-list-padding: 0;
+    --entry-tag-padding: 0.25rem 0.65rem;
+    --entry-tag-border-radius: 5rem;
+    --entry-tag-font-size: 1rem;
+    /* {{-- article h1 --}} */
+    --article-title-bottom-margin: 0;
+
+
+    /* ===== [ FOOTER ] ===== */
+
+    /* {{-- footer --}} */
+    --footer-top-space: 1rem;
+    /* {{-- .footer__content --}} */
+    --space-between-footer-content: .75rem 1.5rem;
+    --footer-content-inner-space: 2rem;
+    --footer-links-gap: 1rem;
 
     /* [ COLORS: Shortcodes ] */
     --colorButton: var(--accent);
@@ -27,8 +216,8 @@
     --colorCalloutWarning: #991B1B;
 
     /* [ FONTS ] */
-    --fontSans: 'Golos Text', system-ui, -apple-system;
-    --fontMono: 'Roboto Mono', ui-monospace, "SF Mono";
+    --font-text: 'Golos Text', system-ui, -apple-system;
+    --font-code: 'Roboto Mono', ui-monospace, "SF Mono";
 
     /* [ HIGHLIGHT CODE ] */
     --code-text: #24292F;
@@ -42,14 +231,16 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121212;
-    --sf: #191919;
-    --sfTwo: #242424;
+    --background: #121212;
+    --surface: #191919;
+    --top-surface: #242424;
     --text: #EDEDED;
-    --textP: #c9c8c8;
+    --paragraph-color: #c9c8c8;
     --muted: #8a8a8a;
     --accent: #3370ff;
     --border: #3F3F3F;
+
+    --header-shadow: 0 0 1rem #0F0F0F;
 
     --bgCalloutInfo: #122A4D;
     --colorCalloutInfo: #BFDBFE;

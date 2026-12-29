@@ -1,6 +1,6 @@
 .tooltip {
-  --tt-bg: #252525;
-  --tt-color: #ffffff;
+  --tt-bg: var(--tooltip-background);
+  --tt-color: var(--tooltip-color);
   --tt-size: .9rem;
   --tt-padding: 7px 11px;
   --tt-radius: 5rem;
