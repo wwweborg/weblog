@@ -1,6 +1,6 @@
 baseURL = 'https://wwweblog.netlify.app/'
 locale = 'en-US'
-title = 'Weblog'
+title = 'Weblog — Hugo theme'
 
 [markup.highlight]
   noClasses = false
