@@ -14,8 +14,13 @@
 /* [ Styles for the main posts page ] */
 main h1 {
   text-align: center;
-  margin: var(--posts-main-page-title-margin);
-  padding-top: var(--posts-main-page-title-top-space);
+  /* padding-top: var(--posts-main-page-title-top-space); */
+  font-size: var(--posts-main-page-title-font-size);
+}
+
+.posts-page-title {
+  margin-top: var(--posts-main-page-title-margin);
+  margin-bottom: 4px;
   font-size: var(--posts-main-page-title-font-size);
 }
 
@@ -144,7 +149,7 @@ main h1 {
   display: flex;
   flex-wrap: wrap;
   gap: var(--entry-breadcrumbs-gap);
-  margin: var(--entry-breadcrumbs-margin);
+  margin-top: var(--entry-breadcrumbs-margin);
   padding: var(--entry-breadcrumbs-padding);
   list-style: none;
 }

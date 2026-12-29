@@ -72,7 +72,7 @@
     /* {{-- main h1 --}} */
     --posts-main-page-title-font-size: 2.5rem;
     --posts-main-page-title-top-space: 6rem;
-    --posts-main-page-title-margin: 0;
+    --posts-main-page-title-margin: 6rem;
     /* {{-- .post-list --}} */
     --posts-gap: 1rem;
     --space-between-posts: 1rem 3rem;
@@ -118,7 +118,7 @@
     --entry-breadcrumbs-bottom-margin: 0.6rem;
     --entry-breadcrumbs-font-size: 1rem;
     --entry-breadcrumbs-gap: 0.4rem;
-    --entry-breadcrumbs-margin: 0;
+    --entry-breadcrumbs-margin: 8rem;
     --entry-breadcrumbs-padding: 0;
     --entry-breadcrumb-separator-space: 0.4rem;
     /* {{-- .entry__header h1 --}} */
