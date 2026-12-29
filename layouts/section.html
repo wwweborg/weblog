@@ -1,5 +1,5 @@
 {{ define "main" }}
-  <h1>{{ .Title }}</h1>
+  <h1{{ if eq .Section "posts" }} class="posts-page-title"{{ end }}>{{ .Title }}</h1>
   {{ .Content }}
   {{ $paginator := .Paginate .Pages.ByDate.Reverse }}
   <div class="post-list">

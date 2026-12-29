@@ -141,3 +141,9 @@ I'd say the most complicated thing in Markdown is creating tables, since even a 
 | Pen      | Stationery |       30 |  $1.20 |
 | Folder   | Office     |        5 | $12.00 |
 ```
+
+| Product  | Category   | Quantity | Price  |
+| :------- | :--------: | -------: | -----: |
+| Notebook | Stationery |       12 |  $4.50 |
+| Pen      | Stationery |       30 |  $1.20 |
+| Folder   | Office     |        5 | $12.00 |
